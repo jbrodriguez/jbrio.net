@@ -9,7 +9,7 @@ pixelfed: '915604755928536874'
 tags:
   - notes
   - reactnative
-  - fonts
+  - font
   - management
   - rust
   - monorepo
@@ -38,4 +38,3 @@ tags:
 [The best Rust books for 2026, reviewed](https://bitfieldconsulting.com/posts/best-rust-books)
 
 > Rust is a popular, modern, memory-safe programming language originated by Graydon Hoare in 2006 and developed at Mozilla
-

@@ -9,7 +9,7 @@ description: "some new fonts, a self-hosted gym tracker, Lightroom reimplemented
 pixelfed: '1014503763381748217'
 tags:
   - notes
-  - fonts
+  - font
   - selfhosting
   - rust
   - ai

@@ -11,7 +11,7 @@ tags:
   - notes
   - ai
   - selfhosting
-  - fonts
+  - font
   - git
   - ios
 ---

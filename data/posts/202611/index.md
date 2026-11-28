@@ -8,7 +8,7 @@ description: 'all things claw + movies, fonts and svg'
 pixelfed: '938470594829108089'
 tags:
   - notes
-  - fonts
+  - font
   - movies
   - html
 ---
@@ -28,4 +28,3 @@ tags:
 [SVG favicons that respect theme preference](https://pawelgrzybek.com/svg-favicons-that-respect-theme-preference/)
 
 > If you’ve been building web for a while, you probably remember the mess of six million files in your `head` element just to have a well-supported favicon
-

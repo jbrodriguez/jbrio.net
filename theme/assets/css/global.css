@@ -189,7 +189,7 @@
   --color-text-50: rgb(251, 251, 251);
   --color-text-100: rgb(232 232 234);
   --color-text-200: rgb(197 197 201);
-  --color-text-300: rgb(161 163 169);
+  --color-text-300: rgb(111 113 121); /* 4.5:1 on bg-300 and bg-500 */
   --color-text-400: rgb(91 93 105);
   --color-text-500: rgb(21 24 40);
   --color-text-600: rgb(19 22 36);
@@ -327,4 +327,12 @@ a {
 
 @utility link {
   @apply underline underline-offset-4 decoration-text-100 text-primary-700 hover:text-primary-500 hover:decoration-primary-500;
+}
+
+/*
+ * Links inside quotes keep an underline: their colour alone is too close
+ * to the quote's grey text to tell them apart.
+ */
+.prose blockquote a {
+  text-decoration-line: underline;
 }

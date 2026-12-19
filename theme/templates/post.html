@@ -47,7 +47,7 @@
             <div class="mt-8 pt-8 border-t border-text-100">
               <div class="flex justify-between items-center gap-4">
                 <div>
-                  <h3 class="text-text-500">Sharing is caring!</h3>
+                  <h2 class="text-text-500">Sharing is caring!</h2>
                   <p class="text-text-400 text-sm max-w-sm">If you got value from this article, please consider sharing it with your friends and colleagues.</p>
                 </div>
                 <div class="flex gap-2">
@@ -55,7 +55,7 @@
                      class="hidden transition px-4 py-1 rounded-full text-lg text-text-200 dark:text-text-400 bg-primary-600 border border-primary-500 dark:border-primary-700 hover:bg-primary-700 hover:border-primary-800 hover:text-text-500">
                     <span class="flex gap-2 items-center text-nowrap">
                       <svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4"><title>Copy Icon</title><path fill="currentColor" d="M21 8.94a1.31 1.31 0 0 0-.06-.27v-.09a1.07 1.07 0 0 0-.19-.28l-6-6a1.07 1.07 0 0 0-.28-.19a.32.32 0 0 0-.09 0a.88.88 0 0 0-.33-.11H10a3 3 0 0 0-3 3v1H6a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-1h1a3 3 0 0 0 3-3V9zm-6-3.53L17.59 8H16a1 1 0 0 1-1-1ZM15 19a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1h1v7a3 3 0 0 0 3 3h5Zm4-4a1 1 0 0 1-1 1h-8a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3v3a3 3 0 0 0 3 3h3Z"/></svg>
-                      <span aria-role="label" data-text-normal="Copy link" data-text-copied="Copied!">Copy link</span>
+                      <span data-text-normal="Copy link" data-text-copied="Copied!">Copy link</span>
                     </span>
                   </a>
                   <a role="button" title="Share on LinkedIn" rel="noopener noreferrer" target="_blank" href="{{shareURL .Post "linkedin"}}"
@@ -78,7 +78,7 @@
 
             <div class="mt-8 pt-8 border-t border-text-100 text-sm">
               <aside class="col-span-10 flex lg:flex-col gap-8 gap-x-16 flex-wrap border-b border-text-100 mb-8 pb-8 lg:border-0 lg:mb-0 lg:pb-0">
-                <div>
+                <dl>
                   <dt class="font-bold text-text-400">Published</dt>
                   <dd class="font-normal text-text-400 text-lg">
                     <time title="{{isoDate .Post.Date}}" datetime="{{isoDate .Post.Date}}">{{fmtDate .Post.Date}}</time>
@@ -87,8 +87,8 @@
                       <time title="{{isoDate .Post.Updated}}" datetime="{{isoDate .Post.Updated}}" class="text-text-300">{{fmtDate .Post.Updated}}</time>
                     {{end}}
                   </dd>
-                </div>
-                <div>
+                </dl>
+                <dl>
                   <dt class="font-bold text-text-400">Topics</dt>
                   <dd class="font-normal text-text-400 text-lg">
                     <ul class="flex flex-wrap gap-1">
@@ -97,7 +97,7 @@
                       {{end}}
                     </ul>
                   </dd>
-                </div>
+                </dl>
               </aside>
             </div>
           </div>

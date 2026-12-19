@@ -44,7 +44,7 @@
   (function () {
     const btn = document.getElementById('copy-link');
     if (!btn) return;
-    const label = btn.querySelector('[aria-role="label"]');
+    const label = btn.querySelector('[data-text-normal]');
     let animating = false;
     if (typeof navigator.clipboard !== 'undefined') {
       btn.classList.remove('hidden');

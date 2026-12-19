@@ -5,6 +5,7 @@
 <body class="flex flex-col font-sans">
   {{template "header" .}}
   <main class="min-h-screen pb-32">
+    <h1 class="sr-only">{{.Site.Title}}</h1>
     <div class="bg-bg-500 relative z-40">
       <div class="mx-auto max-w-screen-xl py-16 px-8 pb-16 flex justify-center">
         <article class="max-w-[850px] text-text-400 prose md:prose-lg lg:prose-xl
@@ -32,6 +33,7 @@
             "Title" "ControlR for Unraid"
             "Image" "/static/controlr.png"
             "ImageAlt" "ControlR"
+            "Priority" "high"
             "Body" "The <strong>ControlR</strong> app, the best way to manage your <strong>Unraid</strong> server. Built with <strong>React Native</strong>.")}}
           {{template "project_card" (dict
             "Href" "https://github.com/jbrodriguez/unbalance/"

@@ -1,6 +1,12 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
 
+/*
+ * dark: utilities follow the site theme (data-theme on <html>), which the
+ * theme switcher sets, instead of the system's colour scheme.
+ */
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
 @source "../../templates/**/*.html";
 @source "../../../data/**/*.md";
 

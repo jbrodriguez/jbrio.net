@@ -15,7 +15,7 @@
                         [&>p:first-of-type]:text-lg/relaxed
                         md:[&>p:first-of-type]:text-xl/relaxed
                         lg:[&>p:first-of-type]:text-2xl/relaxed">
-          <p>Hello, I am <a href="/about">Juan B.</a>, a Software Engineer with more than 20 years of experience in the field.</p>
+          <p>Hello, I am <a href="/about/">Juan B.</a>, a Software Engineer with more than 20 years of experience in the field.</p>
           <p>I'm mostly focused on React Native, but ❤️ coding in general.</p>
           <p>I'm the author of <a href="https://www.apertoire.com/" target="_blank" rel="nofollow noopener noreferrer">ControlR</a>, an app to manage Unraid servers.</p>
           <p>Welcome to my site, where I post about tech, software, books and other random stuff.</p>
@@ -53,9 +53,9 @@
       <div class="mx-auto max-w-screen-xl py-8 px-8">
         <h2 class="text-3xl text-text-500 text-center mb-4">Latest Posts</h2>
         <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
-          {{range $i, $p := .Posts}}{{template "blog_card" (card $p (eq $i 0))}}{{end}}
+          {{range $i, $p := .Posts}}{{if lt $i 3}}{{template "blog_card" (card $p (eq $i 0))}}{{else}}{{template "blog_card" (cardLazy $p false)}}{{end}}{{end}}
           <div class="bg-bg-700 rounded-lg flex justify-center items-center py-8">
-            <a href="/posts" class="inline-block py-2 px-4 text-lg rounded border-2 bg-secondary-600 hover:bg-secondary-700 border-secondary-400 text-bg-100">Read the posts</a>
+            <a href="/posts/" class="inline-block py-2 px-4 text-lg rounded border-2 bg-secondary-600 hover:bg-secondary-700 border-secondary-400 text-bg-100">Read the posts</a>
           </div>
         </div>
       </div>

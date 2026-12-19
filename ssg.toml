@@ -5,6 +5,7 @@ site_title       = "Juan B. Rodriguez"
 site_author      = "Juan B. Rodriguez"
 site_description = "Software Engineer"
 twitter_handle   = "jbrodriguezio"
+author_url       = "https://jbrio.net/about/"
 
 # Paths (relative to this file)
 content_dir      = "data"
@@ -16,6 +17,8 @@ dist_dir         = "dist"
 posts_per_page   = 10
 image_widths     = [400, 800, 1200, 1600]
 filter_drafts    = true
+tag_index_min_posts = 3   # smaller tags get noindex and leave the sitemap
+rss_items        = 30     # full text of the newest 30 posts
 
 # Syntax highlighting (any chroma style name)
 chroma_light     = "rose-pine-dawn"

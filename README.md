@@ -33,8 +33,8 @@ reload on changes to `data/`, `theme/`, and `public/`.
 ssg build
 ```
 
-The static website is written to the `./dist` folder, which is what Cloudflare
-Pages deploys.
+The static website is written to the `./dist` folder, which the GitHub workflow
+deploys to Cloudflare Workers (static assets, see `wrangler.toml`).
 
 ## 5. Create a new post
 

@@ -11,7 +11,7 @@
           Posts tagged <span class="font-mono">#{{.CurrentTag}}</span>
         </h1>
         <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
-          {{range .Posts}}{{template "blog_card" (card . false)}}{{end}}
+          {{range $i, $p := .Posts}}{{if lt $i 3}}{{template "blog_card" (card $p false)}}{{else}}{{template "blog_card" (cardLazy $p false)}}{{end}}{{end}}
         </div>
       </div>
     </div>

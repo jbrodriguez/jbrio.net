@@ -1,2 +1,12 @@
 /_images/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Versioned by ssg's asset function (?v=<content hash>), so safe to keep.
+/styles.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/static/*
+  Cache-Control: public, max-age=604800

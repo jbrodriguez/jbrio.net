@@ -5,7 +5,8 @@
 <link rel="sitemap" href="{{.SEO.Sitemap}}" />
 <link rel="alternate" type="application/rss+xml" title="{{.SEO.RSSTitle}}" href="{{.SEO.RSSURL}}" />
 
-<link rel="canonical" href="{{.SEO.Canonical}}" />
+{{with .SEO.Canonical}}<link rel="canonical" href="{{.}}" />{{end}}
+{{with .SEO.Robots}}<meta name="robots" content="{{.}}" />{{end}}
 
 <title>{{.SEO.Title}}</title>
 <meta name="title" content="{{.SEO.Title}}" />
@@ -14,15 +15,18 @@
 <meta property="og:title" content="{{.SEO.Title}}" />
 <meta property="og:description" content="{{.SEO.Description}}" />
 <meta property="og:type" content="{{.SEO.OGType}}" />
-<meta property="og:url" content="{{.SEO.Canonical}}" />
+{{with .SEO.Canonical}}<meta property="og:url" content="{{.}}" />{{end}}
 <meta property="og:image" content="{{.SEO.Image}}" />
 <meta property="og:image:width" content="{{.SEO.ImageWidth}}" />
 <meta property="og:image:height" content="{{.SEO.ImageHeight}}" />
+{{with .SEO.Published}}<meta property="article:published_time" content="{{.}}" />{{end}}
+{{with .SEO.Modified}}<meta property="article:modified_time" content="{{.}}" />{{end}}
 
-<meta property="twitter:card" content="{{.SEO.TwitterCardType}}" />
-<meta property="twitter:image" content="{{.SEO.Image}}" />
-<meta property="twitter:title" content="{{.SEO.Title}}" />
-<meta property="twitter:description" content="{{.SEO.Description}}" />
-<meta property="twitter:url" content="{{.SEO.Canonical}}" />
+<meta name="twitter:card" content="{{.SEO.TwitterCardType}}" />
+<meta name="twitter:image" content="{{.SEO.Image}}" />
+<meta name="twitter:title" content="{{.SEO.Title}}" />
+<meta name="twitter:description" content="{{.SEO.Description}}" />
+{{with .SEO.Canonical}}<meta name="twitter:url" content="{{.}}" />{{end}}
 <meta name="twitter:creator" content="{{.SEO.TwitterHandle}}" />
+{{with .SEO.JSONLD}}<script type="application/ld+json">{{.}}</script>{{end}}
 {{end}}

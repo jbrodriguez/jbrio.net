@@ -11,7 +11,7 @@
           Posts{{if ne .PageNum 1}} (Page {{.PageNum}} of {{.TotalPages}}){{end}}
         </h1>
         <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
-          {{range $i, $p := .Posts}}{{template "blog_card" (card $p (and (eq $.PageNum 1) (eq $i 0)))}}{{end}}
+          {{range $i, $p := .Posts}}{{if lt $i 3}}{{template "blog_card" (card $p (and (eq $.PageNum 1) (eq $i 0)))}}{{else}}{{template "blog_card" (cardLazy $p false)}}{{end}}{{end}}
         </div>
       </div>
     </div>

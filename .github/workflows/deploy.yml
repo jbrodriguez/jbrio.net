@@ -43,12 +43,18 @@ jobs:
 
       - name: Install ssg
         env:
-          # Fetch ssg straight from GitHub so @latest reflects the just-pushed
-          # commit instead of a stale proxy.golang.org cache.
+          # Fetch ssg straight from GitHub so a just-pushed tag is found
+          # instead of a stale proxy.golang.org cache.
           GOPROXY: direct
           GOSUMDB: "off"
         run: |
-          go install github.com/jbrodriguez/ssg/cmd/ssg@latest
+          set -eo pipefail
+          # ssg is released under date tags (2026.12.27, then 2026.12.27.1), and
+          # @latest only knows vX.Y.Z tags. Ask GitHub for the newest date tag,
+          # and use @latest while there is none.
+          tag=$(git ls-remote --tags --refs https://github.com/jbrodriguez/ssg.git '20*' | sed 's|.*/||' | sort -V | tail -1)
+          echo "Installing ssg@${tag:-latest}"
+          go install "github.com/jbrodriguez/ssg/cmd/ssg@${tag:-latest}"
           echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
 
       - name: Build site

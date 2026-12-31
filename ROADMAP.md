@@ -1,6 +1,6 @@
 # Migration Roadmap
 
-Tracking the move from Astro → ssg (`~/code/ssg/`).
+Tracking the move from Astro → ssg (`/Users/talbot/code/ssg/`).
 
 ## Current state (2026-05-24)
 
